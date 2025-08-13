@@ -1,0 +1,428 @@
+schema
+├── element: drugbank
+├── complexType: drugbank-type
+│   ├── sequence: unnamed
+│   │   └── element: drug
+│   ├── attribute: version
+│   └── attribute: exported-on
+├── complexType: drug-type
+│   ├── sequence: unnamed
+│   │   ├── element: drugbank-id
+│   │   ├── element: name
+│   │   ├── element: description
+│   │   ├── element: cas-number
+│   │   ├── element: unii
+│   │   ├── element: average-mass
+│   │   ├── element: monoisotopic-mass
+│   │   ├── element: state
+│   │   ├── element: groups
+│   │   ├── element: general-references
+│   │   ├── element: synthesis-reference
+│   │   ├── element: indication
+│   │   ├── element: pharmacodynamics
+│   │   ├── element: mechanism-of-action
+│   │   ├── element: toxicity
+│   │   ├── element: metabolism
+│   │   ├── element: absorption
+│   │   ├── element: half-life
+│   │   ├── element: protein-binding
+│   │   ├── element: route-of-elimination
+│   │   ├── element: volume-of-distribution
+│   │   ├── element: clearance
+│   │   ├── element: classification
+│   │   ├── element: salts
+│   │   ├── element: synonyms
+│   │   ├── element: products
+│   │   ├── element: international-brands
+│   │   ├── element: mixtures
+│   │   ├── element: packagers
+│   │   ├── element: manufacturers
+│   │   ├── element: prices
+│   │   ├── element: categories
+│   │   ├── element: affected-organisms
+│   │   ├── element: dosages
+│   │   ├── element: atc-codes
+│   │   ├── element: ahfs-codes
+│   │   ├── element: pdb-entries
+│   │   ├── element: fda-label
+│   │   ├── element: msds
+│   │   ├── element: patents
+│   │   ├── element: food-interactions
+│   │   ├── element: drug-interactions
+│   │   ├── element: sequences
+│   │   ├── element: calculated-properties
+│   │   ├── element: experimental-properties
+│   │   ├── element: external-identifiers
+│   │   ├── element: external-links
+│   │   ├── element: pathways
+│   │   ├── element: reactions
+│   │   ├── element: snp-effects
+│   │   ├── element: snp-adverse-drug-reactions
+│   │   ├── element: targets
+│   │   ├── element: enzymes
+│   │   ├── element: carriers
+│   │   └── element: transporters
+│   ├── attribute: type
+│   ├── attribute: created
+│   └── attribute: updated
+├── complexType: group-list-type
+│   └── sequence: unnamed
+│       └── element: group
+├── complexType: classification-type
+│   └── sequence: unnamed
+│       ├── element: description
+│       ├── element: direct-parent
+│       ├── element: kingdom
+│       ├── element: superclass
+│       ├── element: class
+│       ├── element: subclass
+│       ├── element: alternative-parent
+│       └── element: substituent
+├── complexType: synonym-list-type
+│   └── sequence: unnamed
+│       └── element: synonym
+├── complexType: synonym-type
+├── complexType: salt-list-type
+│   └── sequence: unnamed
+│       └── element: salt
+├── complexType: salt-type
+│   └── sequence: unnamed
+│       ├── element: drugbank-id
+│       ├── element: name
+│       ├── element: unii
+│       ├── element: cas-number
+│       ├── element: inchikey
+│       ├── element: average-mass
+│       └── element: monoisotopic-mass
+├── complexType: drugbank-drug-salt-id-type
+├── complexType: drugbank-metabolite-id-type
+├── complexType: article-type
+│   └── sequence: unnamed
+│       ├── element: ref-id
+│       ├── element: pubmed-id
+│       └── element: citation
+├── complexType: textbook-type
+│   └── sequence: unnamed
+│       ├── element: ref-id
+│       ├── element: isbn
+│       └── element: citation
+├── complexType: link-type
+│   └── sequence: unnamed
+│       ├── element: ref-id
+│       ├── element: title
+│       └── element: url
+├── complexType: attachment-type
+│   └── sequence: unnamed
+│       ├── element: ref-id
+│       ├── element: title
+│       └── element: url
+├── complexType: article-list-type
+│   └── sequence: unnamed
+│       └── element: article
+├── complexType: textbook-list-type
+│   └── sequence: unnamed
+│       └── element: textbook
+├── complexType: link-list-type
+│   └── sequence: unnamed
+│       └── element: link
+├── complexType: attachment-list-type
+│   └── sequence: unnamed
+│       └── element: attachment
+├── complexType: reference-list-type
+│   └── sequence: unnamed
+│       ├── element: articles
+│       ├── element: textbooks
+│       ├── element: links
+│       └── element: attachments
+├── complexType: international-brand-list-type
+│   └── sequence: unnamed
+│       └── element: international-brand
+├── complexType: international-brand-type
+│   └── sequence: unnamed
+│       ├── element: name
+│       └── element: company
+├── complexType: product-list-type
+│   └── sequence: unnamed
+│       └── element: product
+├── complexType: product-type
+│   └── sequence: unnamed
+│       ├── element: name
+│       ├── element: labeller
+│       ├── element: ndc-id
+│       ├── element: ndc-product-code
+│       ├── element: dpd-id
+│       ├── element: ema-product-code
+│       ├── element: ema-ma-number
+│       ├── element: started-marketing-on
+│       ├── element: ended-marketing-on
+│       ├── element: dosage-form
+│       ├── element: strength
+│       ├── element: route
+│       ├── element: fda-application-number
+│       ├── element: generic
+│       ├── element: over-the-counter
+│       ├── element: approved
+│       ├── element: country
+│       └── element: source
+├── complexType: mixture-list-type
+│   └── sequence: unnamed
+│       └── element: mixture
+├── complexType: mixture-type
+│   └── sequence: unnamed
+│       ├── element: name
+│       ├── element: ingredients
+│       └── element: supplemental-ingredients
+├── complexType: packager-list-type
+│   └── sequence: unnamed
+│       └── element: packager
+├── complexType: packager-type
+│   └── sequence: unnamed
+│       ├── element: name
+│       └── element: url
+├── complexType: manufacturer-list-type
+│   └── sequence: unnamed
+│       └── element: manufacturer
+├── complexType: manufacturer-type
+├── complexType: price-list-type
+│   └── sequence: unnamed
+│       └── element: price
+├── complexType: price-type
+│   └── sequence: unnamed
+│       ├── element: description
+│       ├── element: cost
+│       │   └── complexType: unnamed
+│       └── element: unit
+├── complexType: category-list-type
+│   └── sequence: unnamed
+│       └── element: category
+├── complexType: category-type
+│   └── sequence: unnamed
+│       ├── element: category
+│       └── element: mesh-id
+├── complexType: affected-organism-list-type
+│   └── sequence: unnamed
+│       └── element: affected-organism
+├── complexType: dosage-list-type
+│   └── sequence: unnamed
+│       └── element: dosage
+├── complexType: dosage-type
+│   └── sequence: unnamed
+│       ├── element: form
+│       ├── element: route
+│       └── element: strength
+├── complexType: atc-code-list-type
+│   └── sequence: unnamed
+│       └── element: atc-code
+├── complexType: atc-code-type
+│   ├── sequence: unnamed
+│   │   └── element: level
+│   └── attribute: code
+├── complexType: atc-code-level-type
+├── complexType: ahfs-code-list-type
+│   └── sequence: unnamed
+│       └── element: ahfs-code
+├── complexType: pdb-entry-list-type
+│   └── sequence: unnamed
+│       └── element: pdb-entry
+├── complexType: patent-list-type
+│   └── sequence: unnamed
+│       └── element: patent
+├── complexType: patent-type
+│   └── sequence: unnamed
+│       ├── element: number
+│       ├── element: country
+│       ├── element: approved
+│       ├── element: expires
+│       └── element: pediatric-extension
+├── complexType: food-interaction-list-type
+│   └── sequence: unnamed
+│       └── element: food-interaction
+├── complexType: drug-interaction-list-type
+│   └── sequence: unnamed
+│       └── element: drug-interaction
+├── complexType: drug-interaction-type
+│   └── sequence: unnamed
+│       ├── element: drugbank-id
+│       ├── element: name
+│       └── element: description
+├── complexType: sequence-list-type
+│   └── sequence: unnamed
+│       └── element: sequence
+│           └── complexType: unnamed
+├── complexType: calculated-property-list-type
+│   └── sequence: unnamed
+│       └── element: property
+├── complexType: calculated-property-type
+│   └── sequence: unnamed
+│       ├── element: kind
+│       ├── element: value
+│       └── element: source
+├── complexType: experimental-property-list-type
+│   └── sequence: unnamed
+│       └── element: property
+├── complexType: experimental-property-type
+│   └── sequence: unnamed
+│       ├── element: kind
+│       ├── element: value
+│       └── element: source
+├── complexType: external-identifier-list-type
+│   └── sequence: unnamed
+│       └── element: external-identifier
+├── complexType: external-identifier-type
+│   └── sequence: unnamed
+│       ├── element: resource
+│       └── element: identifier
+├── complexType: external-link-list-type
+│   └── sequence: unnamed
+│       └── element: external-link
+├── complexType: external-link-type
+│   └── sequence: unnamed
+│       ├── element: resource
+│       └── element: url
+├── complexType: pathway-list-type
+│   └── sequence: unnamed
+│       └── element: pathway
+├── complexType: pathway-type
+│   └── sequence: unnamed
+│       ├── element: smpdb-id
+│       ├── element: name
+│       ├── element: category
+│       ├── element: drugs
+│       └── element: enzymes
+├── complexType: pathway-drug-list-type
+│   └── sequence: unnamed
+│       └── element: drug
+├── complexType: pathway-drug-type
+│   └── sequence: unnamed
+│       ├── element: drugbank-id
+│       └── element: name
+├── complexType: pathway-enzyme-list-type
+│   └── sequence: unnamed
+│       └── element: uniprot-id
+├── complexType: reaction-list-type
+│   └── sequence: unnamed
+│       └── element: reaction
+├── complexType: reaction-type
+│   └── sequence: unnamed
+│       ├── element: sequence
+│       ├── element: left-element
+│       ├── element: right-element
+│       └── element: enzymes
+├── complexType: reaction-element-type
+│   └── sequence: unnamed
+│       ├── element: drugbank-id
+│       └── element: name
+├── complexType: reaction-enzyme-list-type
+│   └── sequence: unnamed
+│       └── element: enzyme
+├── complexType: reaction-enzyme-type
+│   └── sequence: unnamed
+│       ├── element: drugbank-id
+│       ├── element: name
+│       └── element: uniprot-id
+├── complexType: snp-effect-list-type
+│   └── sequence: unnamed
+│       └── element: effect
+├── complexType: snp-effect-type
+│   └── sequence: unnamed
+│       ├── element: protein-name
+│       ├── element: gene-symbol
+│       ├── element: uniprot-id
+│       ├── element: rs-id
+│       ├── element: allele
+│       ├── element: defining-change
+│       ├── element: description
+│       └── element: pubmed-id
+├── complexType: snp-adverse-drug-reaction-list-type
+│   └── sequence: unnamed
+│       └── element: reaction
+├── complexType: snp-adverse-drug-reaction-type
+│   └── sequence: unnamed
+│       ├── element: protein-name
+│       ├── element: gene-symbol
+│       ├── element: uniprot-id
+│       ├── element: rs-id
+│       ├── element: allele
+│       ├── element: adverse-reaction
+│       ├── element: description
+│       └── element: pubmed-id
+├── complexType: polypeptide-list-type
+│   └── sequence: unnamed
+│       └── element: polypeptide
+├── complexType: polypeptide-type
+│   ├── sequence: unnamed
+│   │   ├── element: name
+│   │   ├── element: general-function
+│   │   ├── element: specific-function
+│   │   ├── element: gene-name
+│   │   ├── element: locus
+│   │   ├── element: cellular-location
+│   │   ├── element: transmembrane-regions
+│   │   ├── element: signal-regions
+│   │   ├── element: theoretical-pi
+│   │   ├── element: molecular-weight
+│   │   ├── element: chromosome-location
+│   │   ├── element: organism
+│   │   │   └── complexType: unnamed
+│   │   ├── element: external-identifiers
+│   │   ├── element: synonyms
+│   │   ├── element: amino-acid-sequence
+│   │   ├── element: gene-sequence
+│   │   ├── element: pfams
+│   │   └── element: go-classifiers
+│   ├── attribute: id
+│   └── attribute: source
+├── complexType: polypeptide-external-identifier-list-type
+│   └── sequence: unnamed
+│       └── element: external-identifier
+├── complexType: polypeptide-external-identifier-type
+│   └── sequence: unnamed
+│       ├── element: resource
+│       └── element: identifier
+├── complexType: polypeptide-synonym-list-type
+│   └── sequence: unnamed
+│       └── element: synonym
+├── complexType: sequence-type
+├── complexType: pfam-list-type
+│   └── sequence: unnamed
+│       └── element: pfam
+├── complexType: pfam-type
+│   └── sequence: unnamed
+│       ├── element: identifier
+│       └── element: name
+├── complexType: go-classifier-list-type
+│   └── sequence: unnamed
+│       └── element: go-classifier
+├── complexType: go-classifier-type
+│   └── sequence: unnamed
+│       ├── element: category
+│       └── element: description
+├── complexType: action-list-type
+│   └── sequence: unnamed
+│       └── element: action
+├── complexType: target-list-type
+│   └── sequence: unnamed
+│       └── element: target
+├── complexType: target-type
+│   ├── sequence: unnamed
+│   └── attribute: position
+├── complexType: enzyme-list-type
+│   └── sequence: unnamed
+│       └── element: enzyme
+├── complexType: enzyme-type
+│   ├── sequence: unnamed
+│   │   ├── element: inhibition-strength
+│   │   └── element: induction-strength
+│   └── attribute: position
+├── complexType: carrier-list-type
+│   └── sequence: unnamed
+│       └── element: carrier
+├── complexType: carrier-type
+│   ├── sequence: unnamed
+│   └── attribute: position
+├── complexType: transporter-list-type
+│   └── sequence: unnamed
+│       └── element: transporter
+└── complexType: transporter-type
+    ├── sequence: unnamed
+    └── attribute: position

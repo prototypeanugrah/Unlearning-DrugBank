@@ -1,0 +1,27 @@
+[project]
+name = "unlearning"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "accelerate>=1.10.0",
+    "biopython>=1.85",
+    "bitsandbytes>=0.47.0",
+    "ipykernel>=6.30.1",
+    "kernels>=0.9.0",
+    "lxml>=6.0.0",
+    "matplotlib>=3.10.5",
+    "networkx>=3.4.2",
+    "nltk>=3.9.1",
+    "nvitop>=1.5.2",
+    "pandas>=2.3.1",
+    "pyarrow>=21.0.0",
+    "torch==2.6.0",
+    "transformers",
+    "triton-kernels",
+]
+
+[tool.uv.sources]
+triton-kernels = { git = "https://github.com/triton-lang/triton.git", subdirectory = "python/triton_kernels", rev = "main" }
+transformers = { git = "https://github.com/huggingface/transformers.git" }
